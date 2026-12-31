@@ -1,0 +1,31 @@
+name: arabic_digits
+description: >-
+  Number fields that accept Arabic and Persian digits (٠١٢) without losing the
+  caret, plus digit conversion, safe number parsing and Arabic plural forms.
+version: 0.1.0
+homepage: https://www.youssefmohamed.dev
+repository: https://github.com/youssef-mohamed07/arabic_digits
+issue_tracker: https://github.com/youssef-mohamed07/arabic_digits/issues
+topics:
+  - arabic
+  - rtl
+  - localization
+  - input
+  - text-field
+
+screenshots:
+  - description: A phone field and a price field filled from an Arabic keyboard, and a counted noun.
+    path: screenshots/demo.png
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

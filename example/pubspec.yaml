@@ -1,0 +1,21 @@
+name: arabic_digits_example
+description: A demo of the arabic_digits package.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  arabic_digits:
+    path: ../
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
